@@ -63,3 +63,12 @@ See [LICENSES_LOGOS.md](docs/non-included/LICENSES_LOGOS.md) for framework logo 
 
 - **[c4ffein](https://github.com/c4ffein) - Maintainer** - maintains the spec, the test suites and the [demo website](https://demo.realworld.show)
 - **[Manuel Vila](https://github.com/mvila) - Maintainer** - creator of the [Layr framework](https://layrjs.com) and the [CodebaseShow website](https://codebase.show/)
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [realworld-apps/realworld](https://github.com/realworld-apps/realworld), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: própria do projeto (ver o arquivo LICENSE) (mantida sem alterações).
+
+**Fonte original:** https://github.com/realworld-apps/realworld
